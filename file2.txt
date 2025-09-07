@@ -1,2 +1,4 @@
 Hi!
 This is protected branch
+Hi!
+This is sub-branch
